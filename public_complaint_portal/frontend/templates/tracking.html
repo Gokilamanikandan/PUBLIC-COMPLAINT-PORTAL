@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Complaint</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f2f5f9;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+}
+
+.container{
+width:80%;
+max-width:700px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+h2{
+text-align:center;
+color:#0d6efd;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+font-size:16px;
+margin-bottom:20px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:5px;
+font-size:18px;
+cursor:pointer;
+}
+
+button:hover{
+background:#084298;
+}
+
+.result{
+display:none;
+margin-top:30px;
+padding:20px;
+background:#eef7ff;
+border-left:5px solid #0d6efd;
+}
+
+.result p{
+margin:10px 0;
+font-size:17px;
+}
+
+.status{
+font-weight:bold;
+color:green;
+}
+
+.timeline{
+margin-top:20px;
+}
+
+.timeline ul{
+list-style:none;
+padding-left:20px;
+}
+
+.timeline li{
+margin:12px 0;
+position:relative;
+padding-left:20px;
+}
+
+.timeline li::before{
+content:"✔";
+position:absolute;
+left:0;
+color:green;
+font-weight:bold;
+}
+
+footer{
+margin-top:40px;
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Smart Public Complaint Portal
+</header>
+
+<div class="container">
+
+<h2>Track Your Complaint</h2>
+
+<input
+type="text"
+id="complaintID"
+placeholder="Enter Complaint ID (Example: CMP1001)">
+
+<button onclick="trackComplaint()">
+Track Complaint
+</button>
+
+<div class="result" id="result">
+
+<h3>Complaint Details</h3>
+
+<p><strong>Complaint ID :</strong> <span id="id"></span></p>
+
+<p><strong>Category :</strong> Road Damage</p>
+
+<p><strong>Location :</strong> Chennai</p>
+
+<p><strong>Department :</strong> Public Works Department</p>
+
+<p><strong>Status :</strong>
+<span class="status">In Progress</span>
+</p>
+
+<p><strong>Submitted :</strong> 28 July 2026</p>
+
+<div class="timeline">
+
+<h3>Progress Timeline</h3>
+
+<ul>
+
+<li>Complaint Submitted</li>
+
+<li>Complaint Verified</li>
+
+<li>Assigned to Officer</li>
+
+<li>Repair Work Started</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Smart Public Complaint Portal
+
+</footer>
+
+<script>
+
+function trackComplaint(){
+
+let id=document.getElementById("complaintID").value;
+
+if(id==""){
+
+alert("Please Enter Complaint ID");
+
+return;
+
+}
+
+document.getElementById("id").innerHTML=id;
+
+document.getElementById("result").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Dashboard | Smart Public Complaint Portal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Header */
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:18px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Navigation */
+
+nav{
+    background:#084298;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Welcome */
+
+.welcome{
+    text-align:center;
+    padding:25px;
+}
+
+.welcome h2{
+    color:#0d6efd;
+}
+
+/* Cards */
+
+.cards{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    color:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 5px 10px rgba(0,0,0,.2);
+}
+
+.total{
+    background:#0d6efd;
+}
+
+.pending{
+    background:#ffc107;
+    color:black;
+}
+
+.progress{
+    background:#17a2b8;
+}
+
+.resolved{
+    background:#198754;
+}
+
+.card h1{
+    font-size:45px;
+}
+
+/* Table */
+
+.table-section{
+    width:90%;
+    margin:40px auto;
+}
+
+.table-section h2{
+    margin-bottom:15px;
+    color:#0d6efd;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th{
+    background:#0d6efd;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+.status-pending{
+    color:orange;
+    font-weight:bold;
+}
+
+.status-progress{
+    color:blue;
+    font-weight:bold;
+}
+
+.status-resolved{
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+Smart Public Complaint Portal
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="complaint.html">Submit Complaint</a>
+
+<a href="tracking.html">Track Complaint</a>
+
+<a href="login.html">Logout</a>
+
+</nav>
+
+<div class="welcome">
+
+<h2>Welcome, Citizen 👋</h2>
+
+<p>Monitor all your complaints from this dashboard.</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card total">
+<h3>Total Complaints</h3>
+<h1>18</h1>
+</div>
+
+<div class="card pending">
+<h3>Pending</h3>
+<h1>6</h1>
+</div>
+
+<div class="card progress">
+<h3>In Progress</h3>
+<h1>5</h1>
+</div>
+
+<div class="card resolved">
+<h3>Resolved</h3>
+<h1>7</h1>
+</div>
+
+</div>
+
+<div class="table-section">
+
+<h2>Recent Complaints</h2>
+
+<table>
+
+<tr>
+
+<th>Complaint ID</th>
+
+<th>Category</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>CMP1001</td>
+
+<td>Road Damage</td>
+
+<td>Anna Nagar</td>
+
+<td class="status-pending">Pending</td>
+
+</tr>
+
+<tr>
+
+<td>CMP1002</td>
+
+<td>Garbage</td>
+
+<td>Tambaram</td>
+
+<td class="status-progress">In Progress</td>
+
+</tr>
+
+<tr>
+
+<td>CMP1003</td>
+
+<td>Street Light</td>
+
+<td>Velachery</td>
+
+<td class="status-resolved">Resolved</td>
+
+</tr>
+
+<tr>
+
+<td>CMP1004</td>
+
+<td>Water Supply</td>
+
+<td>Chromepet</td>
+
+<td class="status-progress">In Progress</td>
+
+</tr>
+
+<tr>
+
+<td>CMP1005</td>
+
+<td>Drainage</td>
+
+<td>Guindy</td>
+
+<td class="status-pending">Pending</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+
+© 2026 Smart Public Complaint Portal | User Dashboard
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Complaint</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.container{
+width:60%;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,.2);
+}
+
+h2{
+color:#0d6efd;
+margin-bottom:20px;
+text-align:center;
+}
+
+label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+
+input,select,textarea{
+
+width:100%;
+padding:12px;
+margin-top:8px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+button{
+
+width:100%;
+padding:14px;
+margin-top:25px;
+border:none;
+background:#0d6efd;
+color:white;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#084298;
+
+}
+
+.result{
+
+margin-top:20px;
+padding:15px;
+background:#e9f7ef;
+border-left:6px solid green;
+display:none;
+
+}
+
+.footer{
+
+margin-top:30px;
+text-align:center;
+color:gray;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+Smart Public Complaint Portal
+
+</header>
+
+<div class="container">
+
+<h2>Submit Complaint</h2>
+
+<form id="complaintForm">
+
+<label>Complaint Title</label>
+
+<input
+type="text"
+id="title"
+placeholder="Enter Complaint Title"
+required>
+
+<label>Complaint Category</label>
+
+<select id="category">
+
+<option>Road Damage</option>
+
+<option>Garbage</option>
+
+<option>Water Supply</option>
+
+<option>Electricity</option>
+
+<option>Street Light</option>
+
+<option>Drainage</option>
+
+<option>Other</option>
+
+</select>
+
+<label>Location</label>
+
+<input
+type="text"
+placeholder="Enter Complaint Location"
+required>
+
+<label>Complaint Description</label>
+
+<textarea
+id="description"
+placeholder="Explain your complaint..."
+required>
+</textarea>
+
+<label>Upload Image</label>
+
+<input
+type="file"
+accept="image/*">
+
+<label>Priority</label>
+
+<select>
+
+<option>Low</option>
+
+<option>Medium</option>
+
+<option>High</option>
+
+</select>
+
+<button type="submit">
+
+Submit Complaint
+
+</button>
+
+</form>
+
+<div class="result" id="result">
+
+<h3>✅ Complaint Submitted Successfully</h3>
+
+<p id="ticket"></p>
+
+<p id="ai"></p>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+© 2026 Smart Public Complaint Portal
+
+</div>
+
+<script>
+
+document.getElementById("complaintForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let title=document.getElementById("title").value;
+
+let category=document.getElementById("category").value;
+
+let ticket="CMP"+Math.floor(Math.random()*100000);
+
+document.getElementById("ticket").innerHTML=
+"<b>Complaint ID :</b> "+ticket;
+
+document.getElementById("ai").innerHTML=
+"<b>AI Suggestion :</b> Complaint categorized as <b>"+category+"</b> and forwarded to the respective department.";
+
+document.getElementById("result").style.display="block";
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
